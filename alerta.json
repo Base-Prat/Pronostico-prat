@@ -1,11 +1,36 @@
 {
-  "generado": "2026-12-02T08:55:37.837979+00:00",
+  "generado": "2026-12-03T11:26:27.240332+00:00",
   "sector": "Bahía Chile - Puerto Soberanía (Base Prat)",
   "umbrales": {
     "visibilidad_km": 1.0,
     "temp_min_c": -10.0,
     "viento_racha_kt": 24
   },
-  "hay_alerta": false,
-  "avisos": []
+  "hay_alerta": true,
+  "avisos": [
+    {
+      "tipo": "viento",
+      "cuando": "Sábado 05 · 18 a 21 Hora Local",
+      "valor": "25 kt (sostenido)",
+      "detalle": "Este 20/25 KT rachas 35 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Sábado 05 · 21 a 24 Hora Local",
+      "valor": "35 kt (sostenido)",
+      "detalle": "E/SE 25/35 KT rachas 40 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Domingo 06 · 00 a 03 Hora Local",
+      "valor": "35 kt (sostenido)",
+      "detalle": "E/SE 25/35 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Domingo 06 · 03 a 06 Hora Local",
+      "valor": "30 kt (sostenido)",
+      "detalle": "E/SE 20/30 KT"
+    }
+  ]
 }
