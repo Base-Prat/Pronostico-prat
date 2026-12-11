@@ -1,11 +1,60 @@
 {
-  "generado": "2026-12-11T03:21:51.765189+00:00",
+  "generado": "2026-12-11T20:46:25.402055+00:00",
   "sector": "Bahía Chile - Puerto Soberanía (Base Prat)",
   "umbrales": {
     "visibilidad_km": 1.0,
     "temp_min_c": -10.0,
     "viento_racha_kt": 24
   },
-  "hay_alerta": false,
-  "avisos": []
+  "hay_alerta": true,
+  "avisos": [
+    {
+      "tipo": "viento",
+      "cuando": "Martes 15 · 18 a 21 Hora Local",
+      "valor": "25 kt (sostenido)",
+      "detalle": "E/SE 20/25 KT rachas 40 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Martes 15 · 21 a 24 Hora Local",
+      "valor": "25 kt (sostenido)",
+      "detalle": "SE 20/25 KT rachas 45 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Domingo 20 · 03 a 06 Hora Local",
+      "valor": "25 kt (sostenido)",
+      "detalle": "Este 20/25 KT rachas 40 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Domingo 20 · 06 a 09 Hora Local",
+      "valor": "25 kt (sostenido)",
+      "detalle": "Este 20/25 KT rachas 45 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Domingo 20 · 09 a 12 Hora Local",
+      "valor": "35 kt (sostenido)",
+      "detalle": "E/SE 25/35 KT rachas 45 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Domingo 20 · 12 a 15 Hora Local",
+      "valor": "35 kt (sostenido)",
+      "detalle": "E/SE 25/35 KT rachas 45 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Domingo 20 · 15 a 18 Hora Local",
+      "valor": "25 kt (sostenido)",
+      "detalle": "E/SE 20/25 KT rachas 45 KT"
+    },
+    {
+      "tipo": "viento",
+      "cuando": "Domingo 20 · 21 a 24 Hora Local",
+      "valor": "25 kt (sostenido)",
+      "detalle": "E/SE 20/25 KT rachas 45 KT"
+    }
+  ]
 }
